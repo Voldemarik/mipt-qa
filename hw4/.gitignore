@@ -1,0 +1,7 @@
+/TestProject/
+allure-results/
+allure-report/
+.vscode/
+.idea/
+*.test
+*.out
