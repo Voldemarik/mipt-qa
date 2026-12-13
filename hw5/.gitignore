@@ -1,0 +1,6 @@
+allure-results/
+allure-report/
+
+.idea/
+.vscode/
+.DS_Store
